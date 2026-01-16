@@ -1,0 +1,1 @@
+Diese MVP nutzt Map-basierte Speicherung (Hive ohne Adapter).
